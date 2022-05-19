@@ -18,7 +18,7 @@ Language: Java.
 | 09 | 21 Nov | TCA Revision: QUIZ + selected exercises? | |  
 | 10 | 28 Nov | **TCA1** | **TCA1** |
 | 11 | 05 Dec | TCA1 FEEDBACK + Greenfoot 3 | | 
-| 12 | 12 Dec | Greenfoot 4 | Greenfoot 4  |  
+| 12 | 12 Dec | Greenfoot 4 | |  
 | **3** | **Weeks** | **CHRISTMAS VACATION** | **CHRISTMAS VACATION** | 
 | 13 | 09 Jan | PR1 Game/Code Walkthrough | |   
 | 14 | 16 Jan | PR1 Game/Code Walkthrough  | | 
