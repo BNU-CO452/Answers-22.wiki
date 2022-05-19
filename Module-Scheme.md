@@ -15,7 +15,7 @@ Language: Java.
 | 06 | 31 Oct | **CW1 DUE** | **CW1 DUE** | |
 | 07 | 07 Nov | GreenFoot 1 |  | |
 | 08 | 14 Nov | GreenFoot 2 | | 
-| 09 | 21 Nov | TCA Revision - selected exercises? |  |  | 
+| 09 | 21 Nov | TCA Revision: QUIZ + selected exercises? |  |  | 
 | 10 | 28 Nov | **TCA1** | **TCA1** | **TCA1** |
 | 11 | 05 Dec | TCA1 FEEDBACK + Greenfoot 3 | | |
 | 12 | 12 Dec | Greenfoot 4 | Greenfoot 4  |  |
