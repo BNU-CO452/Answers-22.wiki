@@ -6,7 +6,7 @@ Language: Java.
 
 
 | Week | Week Begin | Subject | App Start | App End |
-| :---: | :---: | ---- | ---- | ---- | ---- |
+| :---: | :---: | ---- | ---- | ---- |
 | 01 | 07 Feb | Admin, IDE setup, Variables, Main, IO | [App01:DistanceConverter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01-Distance-Converter) | |
 | 02 | 14 Feb | [PPT-02: Refactoring & Selection](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-02%20Refactoring%20Selection.pdf) | App01 | |
 | 03 | 21 Feb | [ASP.NET Core MVC](https://youtu.be/2D9sdzCbIhE) | [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02-BMI-Calculator), App01 | |
