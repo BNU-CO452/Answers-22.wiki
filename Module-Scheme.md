@@ -12,7 +12,7 @@ Language: Java.
 | 03 | 10 Oct | VSC OOP | | 
 | 04 | 17 Oct | VSC ArrayLists | | 
 | 05 | 24 Oct | Workshop | | 
-| 06 | 31 Oct | **CW1 DUE** | **CW1 DUE** | 
+| 06 | 31 Oct | **CW1** | **CW1** | 
 | 07 | 07 Nov | GreenFoot 1 | | 
 | 08 | 14 Nov | GreenFoot 2 | | 
 | 09 | 21 Nov | TCA Revision: QUIZ + selected exercises? | |  
