@@ -17,9 +17,9 @@ Language: Java.
 | 08 | 14 Nov | GreenFoot 2 | | 
 | 09 | 21 Nov | TCA Revision |  |  | 
 | 10 | 28 Nov | **TCA1** | **TCA1** | **TCA1** |
-| 11 | 02 May | TCA1 FEEDBACK + Greenfoot 3 | | |
-| 12 | 09 May | Greenfoot 4 | Greenfoot 4  |  |
+| 11 | 05 Dec | TCA1 FEEDBACK + Greenfoot 3 | | |
+| 12 | 12 Dec | Greenfoot 4 | Greenfoot 4  |  |
 | **3** | **Weeks** | **CHRISTMAS VACATION** | **CHRISTMAS VACATION** | |
-| 13 | 16 May | PR1 Game/Code Walkthrough |   |   |
-| 14 | 23 May | PR1 Game/Code Walkthrough  | | |
-| 15 | 30 May | **PR1 Game/Code Walkthrough** |  Final Marking | Module mark  |
+| 13 | 09 Jan | PR1 Game/Code Walkthrough |   |   |
+| 14 | 16 Jan | PR1 Game/Code Walkthrough  | | |
+| 15 | 23 Jan | **PR1 Game/Code Walkthrough** |  Final Marking | Module mark  |
